@@ -28,8 +28,9 @@ happens on your phone.
 - **Talk to her.** Tap the orb and say what you would like to hear, or type it in a chat. She is Jasmine
   ("Xiǎomíng Tóngxué" in Chinese), and she answers in your language.
 - **She listens when you play.** With a piano connected, every note you play is kept in My Playing, with nothing
-  to tap. Play along with her and the two of you are kept together. Ask her how it went, and she tells you what she
-  heard: how it compares with the last time, and how many times you have come back to it.
+  to tap; play along with her and the two of you are kept together. Any other piano she hears by its sound, through
+  the phone: tell her you are about to play. Ask her how it went, and she tells you what she heard: how it compares
+  with the last time, the places where you stopped before, and how many times you have come back to it.
 
 The library, the piano and My Playing need no key and no account. Finding pieces online and talking to her are the
 advanced features, which you turn on when you want them.
@@ -57,8 +58,10 @@ https://github.com/user-attachments/assets/72d8e064-f4ca-405b-b6a3-6b7f0a3c7f2b
   note a step in the air, with balls that bounce from note to note. It can show the notes going by instead, or, in
   Piano View, a piano with its keys and its pedal going down. There is a classic player with a click wheel, too.
 - **Add.** The + in the library adds MIDI files from the phone, or searches online by name or with a video link.
-- **Play it yourself.** Sit down and play. A take shows in My Playing as you go and is kept half a minute after you
-  stop. Play along with her, and the take is an Ensemble: her part and yours, each of which can be turned off. Play
+- **Play it yourself.** Sit down and play. With a piano connected, a take shows in My Playing as you go and is kept
+  half a minute after you stop. On any other piano, tell her you are about to play: she listens through the phone
+  until you say you have finished, and what she hears becomes a take, though its sound is not kept. Play along
+  with her, and the take is an Ensemble: her part and yours, each of which can be turned off. Play
   a take back on the piano, set where it starts and stops, or, with the advanced features on, send a recording or a
   video of your playing from the phone to have it written down as notes.
 - **Put the phone down.** The Mac plays the piano and the phone is its remote control: lock it, and the music goes
@@ -143,9 +146,10 @@ under the MIT license.
 <dl><dd><details>
 <summary><b>Do I need a digital piano?</b></summary>
 
-One is highly recommended: PianaSoul is made to play a real instrument in your room, and she can listen only when
-you play one. It has to take MIDI, over USB or Bluetooth. Without one, the rest still works: Built-in Piano plays a
-sampled grand through the Mac's own speakers, and an iPad or a Mac with a sound app such as Pianoteq works too.
+One is highly recommended: PianaSoul is made to play a real instrument in your room, and with one connected every
+note you play is kept. It has to take MIDI, over USB or Bluetooth. Without one, the rest still works: Built-in
+Piano plays a sampled grand through the Mac's own speakers, an iPad or a Mac with a sound app such as Pianoteq works
+too, and she can listen to any piano through the phone when you tell her you are about to play.
 </details></dd></dl>
 
 <dl><dd><details>
